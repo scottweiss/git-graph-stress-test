@@ -1,21 +1,21 @@
-// Application entry point
+// Application entry point - Bob's version
 function main() {
-  console.log("Hello World");
-  init();
-  run();
-  cleanup();
+  console.log("Hello from Bob");
+  initBob();
+  runBob();
+  cleanupBob();
 }
 
-function init() {
-  console.log("Initializing...");
+function initBob() {
+  console.log("Bob initializing...");
 }
 
-function run() {
-  console.log("Running...");
+function runBob() {
+  console.log("Bob running...");
 }
 
-function cleanup() {
-  console.log("Cleaning up...");
+function cleanupBob() {
+  console.log("Bob cleaning up...");
 }
 
 main();
