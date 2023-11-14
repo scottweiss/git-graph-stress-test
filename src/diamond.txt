@@ -1,1 +1,2 @@
 diamond root
+left path
