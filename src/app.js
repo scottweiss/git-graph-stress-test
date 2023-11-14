@@ -1,21 +1,21 @@
-// Application entry point
+// Application entry point - Alice's version
 function main() {
-  console.log("Hello World");
-  init();
-  run();
-  cleanup();
+  console.log("Hello from Alice");
+  initAlice();
+  runAlice();
+  cleanupAlice();
 }
 
-function init() {
-  console.log("Initializing...");
+function initAlice() {
+  console.log("Alice initializing...");
 }
 
-function run() {
-  console.log("Running...");
+function runAlice() {
+  console.log("Alice running...");
 }
 
-function cleanup() {
-  console.log("Cleaning up...");
+function cleanupAlice() {
+  console.log("Alice cleaning up...");
 }
 
 main();
