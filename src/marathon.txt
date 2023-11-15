@@ -49,3 +49,4 @@ marathon step 48: Tue Nov 14 16:49:20 PST 2023
 marathon step 49: Tue Nov 14 16:50:20 PST 2023
 marathon step 50: Tue Nov 14 16:51:20 PST 2023
 marathon step 51: Tue Nov 14 16:52:20 PST 2023
+marathon step 52: Tue Nov 14 16:53:20 PST 2023
